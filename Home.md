@@ -1,4 +1,6 @@
 # UHF Radio Firmware #
+See [[here|Project Details]] for project details.
+
 ## Installation Instructions ##
 ### AVR ISP Programmer ###
 1. download the files under /bin
