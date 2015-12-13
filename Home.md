@@ -36,6 +36,6 @@ reacting to mode switch, MPG switch and channel rotary switch
 
 ### Programming cable ###
 The flat wire cable to connect a avr isp programmer to the Control Board has to be modified.
-[[USBAVRISPprogrammerGuide](USBAVRISPprogrammerGuide.md)]
+[[USB AVR ISP Programmer Guide|USB AVR ISP Programmer Guide]]
 
 See board file for pin layout, until the manual is updated.
