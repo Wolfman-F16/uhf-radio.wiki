@@ -8,6 +8,12 @@ See [[here|Project Details]] for project details.
 
 `avrdude -c m16 -p usbtiny -U flash:uhf.cp.rev.hex -U eeprom:w:uhf.crp.rev.eep -Ulfuse:v:0xCE:m -Uhfuse:v:0xD1:m`
  
+#### Programming cable ####
+The flat wire cable to connect a avr isp programmer to the Control Board has to be modified.
+[[USB AVR ISP Programmer Guide|USB AVR ISP Programmer Guide]]
+
+See board file for pin layout, until the manual is updated.
+
 ### USB Bootloader ###
 1. download the .hex file under /bin (Note: you cannot upload the eeprom file using the USB bootloader)
 1. select ADF on the UHF Radio and power-up the UHF Radio 
@@ -35,9 +41,3 @@ The keystrokes sent to the PC are
 SHF ALT CTRL F4 to F12
 
 reacting to mode switch, MPG switch and channel rotary switch
-
-### Programming cable ###
-The flat wire cable to connect a avr isp programmer to the Control Board has to be modified.
-[[USB AVR ISP Programmer Guide|USB AVR ISP Programmer Guide]]
-
-See board file for pin layout, until the manual is updated.
