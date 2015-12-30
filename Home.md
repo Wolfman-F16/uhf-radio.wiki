@@ -36,8 +36,4 @@ The best solution is to apply external 5V power to the Indication Board and brea
 
 The squelch switch can be used to disable sending key strokes. If you are not connecting the Control Board to the PC, then leave this switch at ON.
 
-The keystrokes sent to the PC are
-
-SHF ALT CTRL F4 to F12
-
-reacting to mode switch, MPG switch and channel rotary switch
+The keystrokes sent to the PC are reacting to mode switch, MPG switch and channel rotary switch, as well as frequency knobs.
