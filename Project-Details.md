@@ -21,3 +21,6 @@ Links to tools:<br>
 <a href='http://avr-eclipse.sourceforge.net/wiki/index.php/Plugin_Download'>http://avr-eclipse.sourceforge.net/wiki/index.php/Plugin_Download</a><br>
 <a href='http://www.atmel.com/tools/STUDIOARCHIVE.aspx'>http://www.atmel.com/tools/STUDIOARCHIVE.aspx</a><br>
 <a href='http://www.cadsoft.de/download-eagle/?language=en'>http://www.cadsoft.de/download-eagle/?language=en</a>
+
+## Bill of Materials ##
+The BOM is part of the quickstart guide (see /doc/UHF Quickstart.1.0.3.pdf). However, make sure to check the bom-errata.md, too.
